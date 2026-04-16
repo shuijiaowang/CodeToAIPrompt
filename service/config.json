@@ -1,0 +1,40 @@
+{
+  "enable_listen": false,
+  "listen_addr": "127.0.0.1:8080",
+  "repo_root": "E:/code/CodeToAIPrompt",
+  "task_prompt": "请根据项目代码和 docs 文档生成一个可直接发给 AI 的完整提示词文本。",
+  "output_dir_name": "ask_ai_outputs",
+  "max_file_bytes": 200000,
+  "include_extensions": [
+    ".go",
+    ".md",
+    ".txt",
+    ".js",
+    ".ts",
+    ".vue",
+    ".css",
+    ".html",
+    ".json"
+  ],
+  "exclude_dirs": [
+    ".git",
+    "node_modules",
+    "dist",
+    "build",
+    "out",
+    "ask_ai_outputs",
+    ".idea",
+    ".cursor"
+  ],
+  "exclude_files": [],
+  "global_strip": [
+    "style"
+  ],
+  "vue_strip": ["style"],
+  "doc_files": [
+    "开发文档.txt",
+    "后端文档.txt",
+    "前端浏览器插件文档.txt"
+  ]
+}
+
